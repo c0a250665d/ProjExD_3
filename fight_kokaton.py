@@ -205,6 +205,7 @@ def main():
                         bird.change_img(6, screen)  #練習３：喜びエフェクト
                         pg.display.update()
                         #time.sleep(1)
+                        
         for i, beam in enumerate(beams):
             if beam is not None:
                 if not beam.update(screen):
